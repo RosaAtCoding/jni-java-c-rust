@@ -1,0 +1,4 @@
+$ cargo build --release
+$ kotlinc Main.kt -include-runtime -d Proyecto.jar
+$ java -Djava.library.path=./target/release -jar Proyecto.jar
+
