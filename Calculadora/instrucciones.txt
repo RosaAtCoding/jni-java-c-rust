@@ -1,0 +1,13 @@
+1. El código en Java (Calculadora.java)
+
+2. Generar el archivo de cabecera (.h)
+$ javac -h . Calculadora.java
+
+3. El código en C (nativa.c)
+
+4. Compilación y Ejecución
+$ gcc -shared -fPIC -I"$JAVA_HOME/include" -I"$JAVA_HOME/include/linux" nativa.c -o libnativa.so
+
+5. Ejecución
+$ java -Djava.library.path=. Calculadora
+
